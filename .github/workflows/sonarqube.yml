@@ -87,7 +87,7 @@ jobs:
           ping: sonar.pangolin-huchen.ts.net
 
       - name: SonarQube scan
-        uses: SonarSource/sonarqube-scan-action@v8
+        uses: SonarSource/sonarqube-scan-action@v9
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
         with:
